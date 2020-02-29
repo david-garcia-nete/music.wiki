@@ -1,1 +1,1 @@
-I'd like to make an electronic music song.  
+I'd like to make an electronic music song.  One thing that really distinguishes electronic music from regular music is the synthesis of sounds.  
