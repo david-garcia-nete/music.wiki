@@ -1,1 +1,1 @@
-I'd like to make an electronic music song.  One thing that really distinguishes electronic music from regular music is the synthesis of sounds.  
+I'd like to make an electronic music song.  One thing that really distinguishes electronic music from regular music is the synthesis of sounds.  Even with all those sound effects, you still need old fashioned musical elements.  I want to use the Yoshimi synth.  I'm going to finish reading the manual to hit the ground running.   
